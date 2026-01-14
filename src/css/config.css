@@ -1,0 +1,55 @@
+.settings-form {
+	margin: 20px;
+	max-width: 800px;
+}
+
+.message {
+	padding: 10px;
+	margin-bottom: 20px;
+	border-radius: 3px;
+}
+
+.success-message {
+	background-color: #e3f2fd;
+	color: #1976d2;
+	border: 1px solid #bbdefb;
+}
+
+.error-message {
+	background-color: #ffebee;
+	color: #d32f2f;
+	border: 1px solid #ffcdd2;
+}
+
+.form-group {
+	margin-bottom: 20px;
+}
+
+.form-label {
+	font-weight: bold;
+	margin-bottom: 5px;
+	display: block;
+}
+
+.form-control {
+	width: 100%;
+	padding: 8px;
+	border: 1px solid #e3e7e8;
+	border-radius: 3px;
+}
+
+.checkbox-list {
+	margin-top: 10px;
+}
+
+.checkbox-item {
+	margin-bottom: 5px;
+}
+
+.button-row {
+	margin-top: 30px;
+}
+
+.kintone-btn {
+	margin-right: 10px;
+}

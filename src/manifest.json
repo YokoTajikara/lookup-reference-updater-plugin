@@ -1,0 +1,41 @@
+{
+	"manifest_version": 1,
+	"version": 1,
+	"type": "APP",
+	"name": {
+		"ja": "ルックアップ参照元更新プラグイン",
+		"en": "Lookup Reference Updater Plugin"
+	},
+	"description": {
+		"ja": "ルックアップフィールドでコピーした値を編集し、参照元アプリを更新するプラグイン",
+		"en": "Update the reference app when editing copied lookup fields"
+	},
+	"icon": "image/icon.png",
+	"homepage_url": {
+		"ja": "https://example.com/ja/",
+		"en": "https://example.com/en/"
+	},
+	"desktop": {
+		"js": [
+			"js/desktop.js"
+		],
+		"css": [
+			"css/desktop.css"
+		]
+	},
+	"config": {
+		"html": "html/config.html",
+		"js": [
+			"js/config.js"
+		],
+		"css": [
+			"css/config.css"
+		],
+		"required_params": [
+			"lookupField",
+			"refAppId",
+			"lookupKeyField",
+			"copyFields"
+		]
+	}
+}

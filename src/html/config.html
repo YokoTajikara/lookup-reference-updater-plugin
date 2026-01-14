@@ -1,0 +1,56 @@
+<div class="settings-form">
+	<h2 class="kintoneplugin-title">ルックアップ参照元更新プラグイン設定</h2>
+	<p class="kintoneplugin-desc">ルックアップフィールドでコピーした値を編集し、参照元アプリを更新するための設定を行います。</p>
+	
+	<div id="message" class="message" style="display: none;"></div>
+	
+	<form id="settings-form">
+	  <div class="form-group">
+		<label class="form-label">
+		  ルックアップフィールド <span class="kintoneplugin-require">*</span>
+		</label>
+		<div class="kintoneplugin-select-outer">
+		  <div class="kintoneplugin-select">
+			<select id="lookup-field-select" name="lookupField" class="form-control" required>
+			  <option value="">--ルックアップフィールドを選択--</option>
+			</select>
+		  </div>
+		</div>
+	  </div>
+	  
+	  <div class="form-group">
+		<label class="form-label">
+		  参照元アプリID <span class="kintoneplugin-require">*</span>
+		</label>
+		<input id="reference-app-id" name="refAppId" type="text" class="form-control" required />
+		<div class="kintoneplugin-desc">参照元アプリのアプリIDを入力してください。</div>
+	  </div>
+	  
+	  <div class="form-group">
+		<label class="form-label">
+		  ルックアップキーフィールド <span class="kintoneplugin-require">*</span>
+		</label>
+		<div class="kintoneplugin-select-outer">
+		  <div class="kintoneplugin-select">
+			<select id="lookup-key-field-select" name="lookupKeyField" class="form-control" required>
+			  <option value="">--参照元アプリIDを先に入力してください--</option>
+			</select>
+		  </div>
+		</div>
+	  </div>
+	  
+	  <div class="form-group">
+		<label class="form-label">
+		  編集・更新するコピーフィールド <span class="kintoneplugin-require">*</span>
+		</label>
+		<div id="copy-fields-container" class="checkbox-list">
+		  <!-- ここにコピーフィールドのチェックボックスが動的に追加されます -->
+		</div>
+	  </div>
+	  
+	  <div class="button-row">
+		<button type="submit" id="save-button" class="kintoneplugin-button-dialog-ok kintone-btn">保存</button>
+		<button type="button" id="cancel-button" class="kintoneplugin-button-dialog-cancel kintone-btn">キャンセル</button>
+	  </div>
+	</form>
+  </div>

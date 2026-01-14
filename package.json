@@ -1,0 +1,18 @@
+{
+	"name": "lookup-reference-updater",
+	"version": "1.0.0",
+	"description": "",
+	"main": "index.js",
+	"scripts": {
+		"build": "kintone-plugin-packer --out dist/lookup-reference-updater.zip src",
+		"build:key": "kintone-plugin-packer --ppk dist/afekhapbgeaeionooidbhkemnihngjid.ppk --out dist/lookup-reference-updater.zip src",
+		"dev": "kintone-plugin-packer --watch --out dist/lookup-reference-updater.zip src",
+		"dev:key": "kintone-plugin-packer --ppk dist/afekhapbgeaeionooidbhkemnihngjid.ppk --watch --out dist/lookup-reference-updater.zip src"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"devDependencies": {
+		"@kintone/plugin-packer": "^8.2.0"
+	}
+}
